@@ -41,7 +41,11 @@ Actualmente continúo trabajando en proyectos personales para poner en práctica
 ### Bases de datos
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,oracle,prisma" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" />
+</p>
+
+<p>
+  <strong>También:</strong> Oracle SQL
 </p>
 
 ### Herramientas
